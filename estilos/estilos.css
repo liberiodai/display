@@ -1,0 +1,38 @@
+h1,
+div,
+p {
+    border: 3px solid blueviolet;
+    /*es la linea*/
+    text-align: center;
+    color: cornflowerblue;
+    padding: 10px;
+    /*espacio que se encuentra entre el titulo y el borde*/
+    display: block;
+}
+
+h1 {
+    display: none;
+}
+
+/*ocultar completamente un elemento del documento.*/
+
+/*p {
+    visibility: hidden;
+}/*no se ve, pero sí ocupa espacio*/
+span {
+    display: block;
+
+    border: 5px solid blue;
+}
+
+a {
+    display: inline;
+    border: 3px solid red;
+    padding: 10px;
+    margin: 10px;
+}
+
+li {
+    display: block;
+    align-items: right;
+}
